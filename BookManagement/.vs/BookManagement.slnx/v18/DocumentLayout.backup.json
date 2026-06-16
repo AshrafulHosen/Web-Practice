@@ -1,0 +1,199 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\welcome.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|solutionrelative:welcome.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|c:\\users\\ashraful\\onedrive\\desktop\\web lab practice\\bookmanagement\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|solutionrelative:login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|solutionrelative:login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\welcome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|solutionrelative:welcome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\edit.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|solutionrelative:edit.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|solutionrelative:default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\viewbooks.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|solutionrelative:viewbooks.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\viewbooks.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|solutionrelative:viewbooks.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\edit.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|solutionrelative:edit.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B13E6537-0B59-4A70-9440-8AC542980C90}|BookManagement.csproj|solutionrelative:default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Welcome.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Welcome.aspx.cs",
+              "RelativeDocumentMoniker": "Welcome.aspx.cs",
+              "ToolTip": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Welcome.aspx.cs",
+              "RelativeToolTip": "Welcome.aspx.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T15:56:07.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Welcome.aspx",
+              "DocumentMoniker": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Welcome.aspx",
+              "RelativeDocumentMoniker": "Welcome.aspx",
+              "ToolTip": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Welcome.aspx",
+              "RelativeToolTip": "Welcome.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-16T15:44:47.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "Login.aspx.cs",
+              "ToolTip": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Login.aspx.cs",
+              "RelativeToolTip": "Login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T15:29:57.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Login.aspx",
+              "RelativeDocumentMoniker": "Login.aspx",
+              "ToolTip": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Login.aspx",
+              "RelativeToolTip": "Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-16T15:21:55.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Edit.aspx.cs",
+              "RelativeDocumentMoniker": "Edit.aspx.cs",
+              "ToolTip": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Edit.aspx.cs",
+              "RelativeToolTip": "Edit.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:52:32.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ViewBooks.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\ViewBooks.aspx.cs",
+              "RelativeDocumentMoniker": "ViewBooks.aspx.cs",
+              "ToolTip": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\ViewBooks.aspx.cs",
+              "RelativeToolTip": "ViewBooks.aspx.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAewD0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T10:49:05.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ViewBooks.aspx",
+              "DocumentMoniker": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\ViewBooks.aspx",
+              "RelativeDocumentMoniker": "ViewBooks.aspx",
+              "ToolTip": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\ViewBooks.aspx",
+              "RelativeToolTip": "ViewBooks.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-16T10:48:18.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "Default.aspx.cs",
+              "ToolTip": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Default.aspx.cs",
+              "RelativeToolTip": "Default.aspx.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T20:47:23.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-15T18:33:33.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.aspx",
+              "DocumentMoniker": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Edit.aspx",
+              "RelativeDocumentMoniker": "Edit.aspx",
+              "ToolTip": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Edit.aspx",
+              "RelativeToolTip": "Edit.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-16T11:38:27.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Default.aspx",
+              "RelativeDocumentMoniker": "Default.aspx",
+              "ToolTip": "C:\\Users\\Ashraful\\OneDrive\\Desktop\\web lab practice\\BookManagement\\Default.aspx",
+              "RelativeToolTip": "Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-15T18:15:51.586Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
